@@ -1,0 +1,119 @@
+:root {
+  --accent: #f6a5c0;
+  --text: #333;
+  --card-bg: rgba(255, 255, 255, 0.85);
+  font-family: "Inter", sans-serif;
+}
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+.snap-vertical {
+  height: 100vh;
+  scroll-snap-type: y mandatory;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+.page {
+  height: 100vh;
+  scroll-snap-align: start;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  box-sizing: border-box;
+  text-align: center;
+}
+/* 1. Sayfa */
+.page-hero {
+  background: linear-gradient(180deg, #fffafc 0%, #ffeef4 100%);
+}
+.couple {
+  font-family: "Playfair Display", serif;
+  font-size: 4rem;
+  margin: 0;
+  color: var(--text);
+}
+.amp {
+  margin: 0 12px;
+  color: var(--accent);
+}
+.lead {
+  margin-top: 1rem;
+  color: #666;
+  font-size: 1.2rem;
+}
+.scroll-hint {
+  margin-top: 2rem;
+  color: #999;
+}
+/* 2. Sayfa */
+.page-info {
+  background: linear-gradient(180deg, #fff 0%, #fff7fb 100%);
+}
+.info-card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 18px;
+  max-width: 700px;
+}
+/* 3. Sayfa */
+.page-form {
+  position: relative;
+  color: #fff;
+  background-image: url('/ISTEME.jpg');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+.page-form::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(2px);
+}
+.form-wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+.form-card {
+  max-width: 520px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 2rem;
+  text-align: center;
+}
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+input {
+  display: block;
+  width: 100%;
+  margin: 0.8rem 0;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+.submit-btn {
+  width: 100%;
+}
+.thank-you h2 {
+  font-family: "Playfair Display", serif;
+  color: var(--accent);
+}
